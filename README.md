@@ -21,7 +21,6 @@ USB Cable
 
 # Program for Triangualar wave generation using TMS320C6745 DSP
 
-
 # Program for Sawtooth wave generation using TMS320C6745 DSP
 
 
